@@ -1,0 +1,6 @@
+{
+  "name": "مسابقات معهد العلم - پەیمانگای عیلم",
+  "description": "پڕۆگرامی فەرمی و پێشبڕکێی زانستی نێوان قوتابیان بۆ پەیمانگای عیلم (کۆمپیوتەر vs نەوت) - مسابقة معهد العلم لعلوم الحاسوب والنفط",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
